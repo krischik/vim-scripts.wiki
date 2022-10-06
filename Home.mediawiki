@@ -99,8 +99,10 @@ Collection of my Vim scripts as submodules. All scripts are dein compatible.
 
 All the plug-in are over 10 years old, fairly stable and changes are rarely made any more.
 
-; ❌ : Plug-in has outlived it's usefulness and I don't update or maintain it any more.
-; ✅ : Plug-in is still used by me and I make update as needed.
+; ❌ 
+  : Plug-in has outlived it's usefulness and I don't update or maintain it any more.
+; ✅ 
+: Plug-in is still used by me and I make update as needed.
 
 /* vim: set textwidth=0 wrap tabstop=8 shiftwidth=4 softtabstop=4 noexpandtab : */
 /* vim: set filetype=mediawiki fileencoding=utf8 fileformat=unix foldmethod=marker : */
