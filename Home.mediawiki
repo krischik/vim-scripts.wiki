@@ -4,7 +4,7 @@ Collection of my Vim scripts as submodules. All scripts are dein compatible.
 
 {|
 |+ List of Scripts
-! [vim.org](https://www.vim.org/scripts/index.php)              
+! [https://www.vim.org/scripts/index.php vim.org]              
 ! Git-Hub                                                   
 ! Name                          
 ! Description                                                       
