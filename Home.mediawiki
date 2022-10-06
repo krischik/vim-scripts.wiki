@@ -95,7 +95,7 @@ Collection of my Vim scripts as submodules. All scripts are dein compatible.
 | ✅
 |}
 
-# Maintainance:
+== Maintainance ==
 
 All the plug-in are over 10 years old, fairly stable and changes are rarely made any more.
 
